@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+scipy
+minisom
+matplotlib
+seaborn
+plotly
+folium
+branca
+Jinja2
+jupyterlab
